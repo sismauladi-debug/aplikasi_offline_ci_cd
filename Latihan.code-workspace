@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"path": ".."
+		},
+		{
+			"name": "workflow_ci_cd",
+			"path": "../workflow_ci_cd"
+		}
+	],
+	"settings": {}
+}
