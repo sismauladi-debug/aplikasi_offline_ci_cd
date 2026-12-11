@@ -7,7 +7,7 @@ on:
     branches: [ main ]
 
 env:
-IMAGE_NAME: aplikasi-offline-first
+  IMAGE_NAME: aplikasi-offline-first
 
 jobs:
   pengujian:
